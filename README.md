@@ -83,3 +83,7 @@ Install all dependencies using:
 
 ```bash
 pip install -r requirements.txt
+
+
+⭐️ Support
+If you find this project useful, please consider giving it a ⭐ and sharing it!
